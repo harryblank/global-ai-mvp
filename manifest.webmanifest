@@ -1,0 +1,10 @@
+{
+  "name": "GLOBAL AI — Customer Operations",
+  "short_name": "GLOBAL AI",
+  "description": "Customer operations demo workspace",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220"
+}
