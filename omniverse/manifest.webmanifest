@@ -1,0 +1,11 @@
+{
+  "name": "OMNIVERSE — An idea becomes a world",
+  "short_name": "OMNIVERSE",
+  "description": "Expand one seed idea into five connected creative dimensions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "icons": [{"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
