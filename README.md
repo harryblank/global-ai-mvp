@@ -2,28 +2,46 @@
 
 **An idea becomes a world.**
 
-OMNIVERSE is an experimental, browser-native creative environment. Give it a seed idea and it expands that seed into five connected creative dimensions: visual direction, sound design, narrative, simulation, and an interactive world blueprint.
+OMNIVERSE is an experimental, browser-native creative environment that expands one seed idea into five connected creative dimensions: visual direction, sound design, narrative, simulation, and a world blueprint.
 
-## Current prototype
-- Runs entirely in the browser; no API key or backend required.
-- Generates deterministic concept structures from a seed and optional constraints.
-- Lets you explore five creative dimensions, copy the result, and export a JSON concept file.
-- Responsive, keyboard-accessible interface with reduced-motion support.
+## Launch the prototype
 
-## Run locally
-Open `index.html` in a modern browser, or serve this folder with any static web server.
+Open the app at [omniverse/index.html](omniverse/index.html). To run locally, download the omniverse folder and open index.html in a modern browser, or start a static server with Python: python -m http.server 8000.
 
-## Deploy with GitHub Pages
-In the repository settings, enable **Pages → Deploy from a branch → main → /(root)**. The included workflow can also publish the site when GitHub Pages is configured for Actions.
+## What works now
+
+- Deterministic idea expansion in five dimensions.
+- Optional creative direction input.
+- Copy individual dimension outputs.
+- Export the complete concept as JSON.
+- Responsive layout and reduced-motion support.
+- No API key, paid AI model, database, or backend required.
+- User input stays in the browser; the prototype does not send it to a server.
+
+## Project structure
+
+- omniverse/index.html — complete browser application.
+- omniverse/manifest.webmanifest — install metadata for supported browsers.
+- omniverse/icon.svg — application icon.
+- omniverse/README.md — product and deployment notes.
+
+## Hosting
+
+The connected GitHub repository is currently **private**. GitHub Free supports GitHub Pages for public repositories; publishing this private repository with Pages requires a paid GitHub plan. The repository has deliberately not been made public.
+
+A zero-compute-cost alternative is a Render static site. Render currently offers static hosting on its Hobby workspace with 5 GB outbound bandwidth and 500 standard build minutes per month shared across the workspace. Usage beyond allowances can be billable where a payment method is available, so keep usage within the free allowance and do not add paid services. See [Render static hosting](https://render.com/hosting/static-sites) and [GitHub plan details](https://docs.github.com/en/get-started/learning-about-github/githubs-plans).
 
 ## Product boundary
-This is a creative ideation prototype, not a general AI model, scientific simulator, or autonomous agent. It does not send user input to a server. Generated outputs are structured creative prompts, not verified facts.
+
+This is a creative ideation prototype, not a general AI model, scientific simulator, or autonomous agent. Its outputs are creative starting points, not verified facts.
 
 ## Roadmap
-1. Validate the creative workflow with real users.
-2. Add optional model adapters with explicit consent and server-side secret handling.
-3. Add project persistence and collaboration.
-4. Add paid exports or team workspaces only after validating demand.
+
+1. Publish the static prototype on a confirmed free host.
+2. Test the workflow with a small group and capture feedback.
+3. Improve the quality and reproducibility of generated concept structures.
+4. Consider optional model integrations only after validating demand, with transparent costs and explicit user consent.
 
 ## License
-MIT
+
+No open-source license has been added yet. Until one is chosen, normal copyright rules apply.
